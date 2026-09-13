@@ -656,5 +656,8 @@ HDD처럼 기계적으로 회전하는 디스크가 없기 때문에 일반적�
 ### 날씨 앱
 
 > **처리된 정보를 사용자에게 보여주는 응용 프로그램**
+<img width="773" height="435" alt="image" src="https://github.com/user-attachments/assets/9dbc2d36-8304-4763-88bc-146e565def61" />
 
-
+<img width="773" height="435" alt="image" src="https://github.com/user-attachments/assets/66efe1c2-f3d3-49ee-a198-d7a326faadc6" />
+<img width="773" height="435" alt="image" src="https://github.com/user-attachments/assets/e5fe6cae-9a16-4036-bb34-99135e2ec202" />
+<img width="773" height="435" alt="image" src="https://github.com/user-attachments/assets/010e86c6-c881-46bd-91ab-8568da5259d2" />
