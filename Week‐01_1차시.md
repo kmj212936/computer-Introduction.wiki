@@ -283,3 +283,6 @@ AI를 사용할 때는 기술의 장점뿐 아니라 다음과 같은 문제도 
 
 > **이번 차시에서 기억할 것**  
 > `전부 외우기보다 핵심을 찾고, 서로 어떻게 연결되는지를 설명할 수 있게 공부한다.`
+<img width="773" height="435" alt="image" src="https://github.com/user-attachments/assets/b4cb56db-c350-40aa-936c-e72cf3c555b8" />
+<img width="773" height="435" alt="image" src="https://github.com/user-attachments/assets/e3a62270-387d-4445-9e0f-e243c1a98e6e" />
+
