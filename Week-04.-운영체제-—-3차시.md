@@ -892,6 +892,10 @@ v03
 
 ---
 
+<img width="1500" height="850" alt="3차시_02_백업과_동기화" src="https://github.com/user-attachments/assets/3c344658-2742-4572-ba68-13c37693e760" />
+<img width="1500" height="850" alt="3차시_03_작업관리자_진단" src="https://github.com/user-attachments/assets/294de3a9-007a-4156-b713-85938f283ddf" />
+
+
 # 시험 직전 핵심 비교
 
 | 개념 | 핵심 |
