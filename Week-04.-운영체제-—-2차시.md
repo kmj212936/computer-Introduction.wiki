@@ -10,6 +10,8 @@
 - **메타데이터와 색인**을 이용해 파일을 효율적으로 검색하는 원리를 이해한다.
 
 ---
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/188e24c4-1ff7-40b4-b53c-52405168ee35" />
+
 
 # 1. 파일과 폴더 그리고 경로
 
