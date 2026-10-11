@@ -9,6 +9,8 @@
 - **장치 드라이버와 입출력 관리**가 필요한 이유를 설명할 수 있다.
 
 ---
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/21759bf7-6845-40bb-9c27-fd7123664d25" />
+
 
 # 1. 운영체제는 무엇을 하는가
 
